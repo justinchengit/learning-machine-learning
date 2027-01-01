@@ -1,0 +1,9 @@
+.venv/
+.vscode/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+# Kaggle competition data may not be redistributed; download it from Kaggle
+titanic_analysis/train.csv
+titanic_analysis/test.csv
+titanic_analysis/gender_submission.csv
